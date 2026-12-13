@@ -12,7 +12,7 @@ Built by five students from **Universitat Politècnica de València (UPV)**.
 
 ---
 
-## The problem
+### The problem
 
 Public administration portals are the worst interfaces most people ever have to use: dense legal text, opaque language, endless forms, five-minute session timeouts. A mistake can cost a scholarship, a benefit, a medical appointment.
 
