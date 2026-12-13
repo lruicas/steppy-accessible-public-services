@@ -92,7 +92,7 @@ Universal access first; a fair paid tier for the people who want more.
     <tr>
       <th align="left"></th>
       <th align="left">Free plan — universal access guaranteed</th>
-      <th align="left">Steppy Plus — €2.99–3.99 / month (or Family plan)</th>
+      <th align="left">Steppy Plus — €2.99/mo (or Family plan €5.99/mo)</th>
     </tr>
   </thead>
   <tbody>
